@@ -31,7 +31,8 @@ Another advantage is that you do not need a static IP address for your node as t
 **If your focus is on privacy, this is the recommended solution.**
 
 ### Clearnet + Tailscale or Zerotier
-Using Tailscale or Zerotier is a very cool alternative. This method is as fast as clearnet and no static IP is required as Tailscale or Zerotier basically emulate a local network of your devices over the internet. While the traffic itself is end to end encrypted and even these services themselves cannot read it you will still provide your IP addresses to that services. Therefore it is less private than Tor.  
+Using Tailscale or Zerotier is a very cool alternative. This method is as fast as clearnet and no static IP is required as Tailscale or Zerotier basically emulate a local network of your devices over the internet. While the traffic itself is end to end encrypted and even these services themselves cannot read it you will still provide your IP addresses to that services. Therefore it is less private than Tor. 
+ 
 **If your focus is on performance, this is the recommended solution.**
 
 
@@ -53,10 +54,9 @@ No detailed info available. Please help to add this information. :)
 [myNode](https://mynodebtc.com/) aims to be the easiest way to run a dedicated, easy to use, Bitcoin Node and Lightning Wallet!
 
 #### How to connect BitBanana:
-No detailed info available. Please help to add this information. :)
 
-    In your the myNode GUI, open the LND Connect page and enter your myNode password. 
-    In BitBanana, scan the QR code in the "gRPC Local IP" tab.
+    - In your the myNode GUI, open the LND Connect page and enter your myNode password. 
+    - In BitBanana, scan the QR code in the "gRPC Local IP" tab.
 
 ### nodl:
 
@@ -64,7 +64,7 @@ No detailed info available. Please help to add this information. :)
 
 #### How to connect BitBanana:
 
-No detailed info available. Please help to add this information. :)
+Sorry, no detailed info available. Please help to add this information. :)
 
 
 ### Raspiblitz:
@@ -73,7 +73,7 @@ The [RaspiBlitz](https://github.com/rootzoll/raspiblitz) is a do-it-yourself Lig
 
 #### How to connect BitBanana:
 
-No detailed info available. Please help to add this information. :)
+Sorry, no detailed info available. Please help to add this information. :)
 
 ### Umbrel:
 
