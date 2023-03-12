@@ -11,7 +11,7 @@ The required information is:
 - A macaroon file  (permission handling for LND node)
 
 This information must be provided to BitBanana as a lndconnect string.  
-The lndconnect string can be either copy/pasted or scanned if it was provided as QR-Code.
+The lndconnect string can be either copy/pasted or scanned if it was provided as QR-Code.  
 How to get access to the lndconnect string depends on the project you used to setup your node.
 As the QR-Code is very dense, sometimes the QR-Code won't scan. Please fall back to copy/paste in these cases.
 
@@ -27,12 +27,12 @@ Using clearnet is very fast, but exposes your IP address. This IP address for yo
 
 ### Tor
 Using the Tor network provides you with the highest privacy, but it is really slow and sometimes not reliable when the network is down.
-Another advantage is that you do not need a static IP address for your node as this is handled by the tor service.
-If your focus is on privacy, this is the recommended solution.
+Another advantage is that you do not need a static IP address for your node as this is handled by the tor service.  
+**If your focus is on privacy, this is the recommended solution.**
 
 ### Clearnet + Tailscale or Zerotier
-Using Tailscale or Zerotier is a very cool alternative. This method is as fast as clearnet and no static IP is required as Tailscale or Zerotier basically emulate a local network of your devices over the internet. While the traffic itself is end to end encrypted and even these services themselves cannot read it you will still provide your IP addresses to that services. Therefore it is less private than Tor.
-If your focus is on performance, this is the recommended solution.
+Using Tailscale or Zerotier is a very cool alternative. This method is as fast as clearnet and no static IP is required as Tailscale or Zerotier basically emulate a local network of your devices over the internet. While the traffic itself is end to end encrypted and even these services themselves cannot read it you will still provide your IP addresses to that services. Therefore it is less private than Tor.  
+**If your focus is on performance, this is the recommended solution.**
 
 
 ## Detailed instructions per project
