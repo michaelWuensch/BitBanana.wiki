@@ -8,6 +8,6 @@ BitBanana combines the full power and control of an always online Lightning node
 If you do not have a lightning node yet get started here.
 
 ### Connecting BitBanana with your node.
-To connect BitBanana to your node refer to the setup guide.
+To connect BitBanana to your node refer to the [setup guide](https://github.com/michaelWuensch/BitBanana/wiki/Setup).
 
 
