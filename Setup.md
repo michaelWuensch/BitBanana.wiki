@@ -28,6 +28,7 @@ Using clearnet is very fast, but exposes your IP address. This IP address for yo
 ### Tor
 Using the Tor network provides you with the highest privacy, but it is really slow and sometimes not reliable when the network is down.
 Another advantage is that you do not need a static IP address for your node as this is handled by the tor service.  
+
 **If your focus is on privacy, this is the recommended solution.**
 
 ### Clearnet + Tailscale or Zerotier
@@ -47,7 +48,7 @@ It is open source and supports on-chain and lightning payments.
 
 
 #### How to connect BitBanana:
-No detailed info available. Please help to add this information. :)
+Sorry, no detailed info available. Please help to add this information. :)
 
 ### myNode:
 
