@@ -96,7 +96,8 @@ Sorry, no detailed info available. Please help to add this information. :)
     - use the three dots in the top right and select "Connect wallet"
     - choose gRPC(Tor) or gRPC(Local Network) as mode
     - scan the QR-Code with BitBanana or copy/paste the lndconnect URL
-    - in BitBanana go to the nodes screen and select the newly added node
+    - in BitBanana go to the "Manage Nodes" section and select the newly added node
     - click on edit connection data
     - replace the Host with the IP address that is shown when you open the Tailscale app on your umbrel.
     - uncheck verify certificate (if you don't want to uncheck this, you will have to add the Tailscale IP to "tlsextraip=" in your lnd.conf and regenerate the certificate)
+    - save the changes
