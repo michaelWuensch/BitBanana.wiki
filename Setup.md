@@ -7,11 +7,11 @@ After your node is setup you need to provide BitBanana with the necessary inform
 
 The required information is:
 - The host and port
-- A certificate  (for secure communication, not needed when tor is enabled)
+- A certificate  (for secure communication, not needed when tor is used)
 - A macaroon file  (permission handling for LND node)
 
 This information must be provided to BitBanana as a lndconnect string.  
-The lndconnect string can be either copy/pasted or scanned if it was provided as QR-Code.  
+The lndconnect string can be either copy/pasted or scanned if it is provided as QR-Code.  
 How to get access to the lndconnect string depends on the project you used to setup your node.
 As the QR-Code is very dense, sometimes the QR-Code won't scan. Please fall back to copy/paste in these cases.
 
