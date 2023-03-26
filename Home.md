@@ -5,6 +5,6 @@ Therefore, it is much more like a remote control for your personal lightning nod
 BitBanana combines the full power and control of an always online lightning node with the flexibility of your mobile phone. Use and access your node, wherever you are!
 
 ### Connecting BitBanana with your node.
-To connect BitBanana to your node refer to the [setup guide](https://github.com/michaelWuensch/BitBanana/wiki/Setup).
+To connect BitBanana to your nodes refer to the [setup guide](https://github.com/michaelWuensch/BitBanana/wiki/Setup).
 
 
