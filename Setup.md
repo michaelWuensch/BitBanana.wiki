@@ -76,28 +76,38 @@ The [RaspiBlitz](https://github.com/rootzoll/raspiblitz) is a do-it-yourself Lig
 
 Sorry, no detailed info available. Please help to add this information. :)
 
+### Start9:
+[Start9](https://start9.com/) is a powerful self-hosted server solution that runs on StartOS, a browser-based graphical operating system designed for hosting various software services like Nextcloud, Bisq, SimpleX, and many more.
+
+#### How to connect BitBanana using Tor:
+
+    - Click on "LND" in the list of installed services.
+    - Next, access the "Properties" section for LND.
+    - Look for the LND Connect gRPC URL provided.
+    - To establish a connection, either scan the QR code using BitBanana or copy and paste the LND Connect gRPC URL.
+
 ### Umbrel:
 
 [Umbrel](https://umbrel.com/) is an OS for running a personal server in your home. Self-host open source apps like Nextcloud, Bitcoin node, and more.
 
 #### How to connect BitBanana using Tor:
 
-    - open the "Lightning Node" app
-    - use the three dots in the top right and select "Connect wallet"
-    - choose gRPC(Tor) as mode
-    - scan the QR-Code with BitBanana or copy/paste the lndconnect URL
+    - Open the "Lightning Node" app
+    - Use the three dots in the top right and select "Connect wallet"
+    - Choose gRPC(Tor) as mode
+    - Scan the QR-Code with BitBanana or copy/paste the lndconnect URL
 
 #### How to connect BitBanana using Clearnet + Tailscale:
 
-    - install the tailscale app on your umbrel
-    - install the tailscale app on your android phone
-    - create a tailscale account
-    - open the "Lightning Node" app on your umbrel
-    - use the three dots in the top right and select "Connect wallet"
-    - choose gRPC(Tor) or gRPC(Local Network) as mode
-    - scan the QR-Code with BitBanana or copy/paste the lndconnect URL
-    - in BitBanana go to the "Manage Nodes" section and select the newly added node
-    - click on edit connection data
-    - replace the Host with the IP address that is shown when you open the Tailscale app on your umbrel.
-    - uncheck verify certificate (if you don't want to uncheck this, you will have to add the Tailscale IP to "tlsextraip=" in your lnd.conf and regenerate the certificate)
-    - save the changes
+    - Install the tailscale app on your umbrel
+    - Install the tailscale app on your android phone
+    - Create a tailscale account
+    - Open the "Lightning Node" app on your umbrel
+    - Use the three dots in the top right and select "Connect wallet"
+    - Choose gRPC(Tor) or gRPC(Local Network) as mode
+    - Scan the QR-Code with BitBanana or copy/paste the lndconnect URL
+    - In BitBanana go to the "Manage Nodes" section and select the newly added node
+    - Click on edit connection data
+    - Replace the Host with the IP address that is shown when you open the Tailscale app on your umbrel.
+    - Uncheck verify certificate (if you don't want to uncheck this, you will have to add the Tailscale IP to "tlsextraip=" in your lnd.conf and regenerate the certificate)
+    - Save the changes
