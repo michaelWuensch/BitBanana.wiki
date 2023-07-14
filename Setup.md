@@ -37,77 +37,13 @@ Using Tailscale or Zerotier is a very cool alternative. This method is as fast a
 **If your focus is on performance, this is the recommended solution.**
 
 
-## Detailed instructions per project
-Connection instructions for different projects: (alphabetically ordered)
+## Detailed connection instructions
+Depending on the project you used to setup your LND node, connection steps may vary.  
+Here are the guides for the most commonly used projects: (alphabetically ordered)
 
-
-### BTCPay:
-
-[BTCPay](https://btcpayserver.org/) is designed for merchants that want to accept bitcoin payments.
-It is open source and supports on-chain and lightning payments.
-
-
-#### How to connect BitBanana:
-Sorry, no detailed info available. Please help to add this information. :)
-
-### myNode:
-
-[myNode](https://mynodebtc.com/) aims to be the easiest way to run a dedicated, easy to use, Bitcoin Node and Lightning Wallet!
-
-#### How to connect BitBanana:
-
-    - In your the myNode GUI, open the LND Connect page and enter your myNode password. 
-    - In BitBanana, scan the QR code in the "gRPC Local IP" tab.
-
-### nodl:
-
-[nodl](https://www.nodl.it/) is an open-source project aimed at providing users with the tools to be financially sovereign through the use of hardware and software that respects your privacy.
-
-#### How to connect BitBanana:
-
-Sorry, no detailed info available. Please help to add this information. :)
-
-
-### Raspiblitz:
-
-The [RaspiBlitz](https://github.com/rootzoll/raspiblitz) is a do-it-yourself Lightning Node running together with a Bitcoin-Fullnode on a RaspberryPi and a nice display for easy setup & monitoring.
-
-#### How to connect BitBanana:
-
-Sorry, no detailed info available. Please help to add this information. :)
-
-### Start9:
-[Start9](https://start9.com/) is a powerful self-hosted server solution that runs on StartOS, a browser-based graphical operating system designed for hosting various software services like Nextcloud, Bisq, SimpleX, and many more.
-
-#### How to connect BitBanana using Tor:
-
-    - Click on "LND" in the list of installed services.
-    - Next, access the "Properties" section for LND.
-    - Look for the LND Connect gRPC URL provided.
-    - To establish a connection, either scan the QR code using BitBanana or copy and paste the LND Connect gRPC URL.
-
-### Umbrel:
-
-[Umbrel](https://umbrel.com/) is an OS for running a personal server in your home. Self-host open source apps like Nextcloud, Bitcoin node, and more.
-
-#### How to connect BitBanana using Tor:
-
-    - Open the "Lightning Node" app
-    - Use the three dots in the top right and select "Connect wallet"
-    - Choose gRPC(Tor) as mode
-    - Scan the QR-Code with BitBanana or copy/paste the lndconnect URL
-
-#### How to connect BitBanana using Clearnet + Tailscale:
-
-    - Install the tailscale app on your umbrel
-    - Install the tailscale app on your android phone
-    - Create a tailscale account
-    - Open the "Lightning Node" app on your umbrel
-    - Use the three dots in the top right and select "Connect wallet"
-    - Choose gRPC(Tor) or gRPC(Local Network) as mode
-    - Scan the QR-Code with BitBanana or copy/paste the lndconnect URL
-    - In BitBanana go to the "Manage Nodes" section and select the newly added node
-    - Click on edit connection data
-    - Replace the Host with the IP address that is shown when you open the Tailscale app on your umbrel.
-    - Uncheck verify certificate (if you don't want to uncheck this, you will have to add the Tailscale IP to "tlsextraip=" in your lnd.conf and regenerate the certificate)
-    - Save the changes
+[BTCPay](https://github.com/michaelWuensch/BitBanana/wiki/Connect-BTCPay)  
+[myNode](https://github.com/michaelWuensch/BitBanana/wiki/Connect-myNode)  
+[nodl](https://github.com/michaelWuensch/BitBanana/wiki/Connect-nodl)  
+[Raspiblitz](https://github.com/michaelWuensch/BitBanana/wiki/Connect-Raspiblitz)  
+[Start9](https://github.com/michaelWuensch/BitBanana/wiki/Connect-Start9)  
+[Umbrel](https://github.com/michaelWuensch/BitBanana/wiki/Connect-Umbrel)  
