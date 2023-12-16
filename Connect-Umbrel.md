@@ -4,7 +4,7 @@
 
 ### How to connect BitBanana using Tor:
 
-    - Open the "Lightning Node" app
+    - Open the "Lightning Node" app on your umbrel
     - Use the three dots in the top right and select "Connect wallet"
     - Choose gRPC(Tor) as mode
     - Scan the QR-Code with BitBanana or copy/paste the lndconnect URL
