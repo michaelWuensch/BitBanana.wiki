@@ -21,5 +21,6 @@
     - In BitBanana go to the "Manage Nodes" section and select the newly added node
     - Click on edit connection data
     - Replace the Host with the IP address that is shown when you open the Tailscale app on your umbrel.
+    - If you want the Tailscale VPN to automatically start whenever you use the node, choose Tailscale under VPN-Automation.
     - Uncheck verify certificate (if you don't want to uncheck this, you will have to add the Tailscale IP to "tlsextraip=" in your lnd.conf and regenerate the certificate)
     - Save the changes
