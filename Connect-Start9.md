@@ -1,7 +1,7 @@
 ## Start9
 [Start9](https://start9.com/) is a powerful self-hosted server solution that runs on StartOS, a browser-based graphical operating system designed for hosting various software services like Nextcloud, Bisq, SimpleX, and many more.
 
-### How to connect BitBanana using Tor:
+### Connect BitBanana using LND and Tor:
 
 - Step 1: Click on "LND" in the list of installed services.
 ![Start9_Step1](https://github.com/michaelWuensch/BitBanana/assets/15313630/1996fe9c-b49d-443d-bb65-d81f7d4de33e)
