@@ -18,7 +18,7 @@ It contains the following information:
 cln-grpc is a connection string to connect to Core Lightning nodes via gRPC.  
 
 It looks like this:  
-`cln-grpc://<HOST>:</PORT>?clientkey=<clientkeyvalue>&clientCert=<clientcertvalue>&caCert=<cacertvalue>`
+`cln-grpc://<HOST>:<PORT>?clientkey=<clientkeyvalue>&clientCert=<clientcertvalue>&caCert=<cacertvalue>`
 
 It contains the following information:
 
