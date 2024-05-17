@@ -1,5 +1,5 @@
-Different connect URI have evolved for different projects.
-This page gives you an overview over the connect URIs that BitBanana can use.
+Different connect URIs have evolved for different projects.
+This page gives an overview over the connect URIs that BitBanana supports.
 
 ## lndconnect
 
