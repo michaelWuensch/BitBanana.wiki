@@ -54,6 +54,7 @@ Here are the guides for the most commonly used projects: (alphabetically ordered
 
 [Alby](https://github.com/michaelWuensch/BitBanana/wiki/Connect-Alby)  
 [BTCPay](https://github.com/michaelWuensch/BitBanana/wiki/Connect-BTCPay)  
+[LNbits](https://github.com/michaelWuensch/BitBanana/wiki/Connect-LNbits)  
 [myNode](https://github.com/michaelWuensch/BitBanana/wiki/Connect-myNode)  
 [nodl](https://github.com/michaelWuensch/BitBanana/wiki/Connect-nodl)  
 [Raspiblitz](https://github.com/michaelWuensch/BitBanana/wiki/Connect-Raspiblitz)  
