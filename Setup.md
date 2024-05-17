@@ -52,6 +52,7 @@ Using Tailscale or Zerotier is a very cool alternative. This method is as fast a
 Depending on the project you used to setup your node, connection steps may vary.  
 Here are the guides for the most commonly used projects: (alphabetically ordered)
 
+[Alby](https://github.com/michaelWuensch/BitBanana/wiki/Connect-Alby)  
 [BTCPay](https://github.com/michaelWuensch/BitBanana/wiki/Connect-BTCPay)  
 [myNode](https://github.com/michaelWuensch/BitBanana/wiki/Connect-myNode)  
 [nodl](https://github.com/michaelWuensch/BitBanana/wiki/Connect-nodl)  
