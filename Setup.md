@@ -2,28 +2,32 @@
 BitBanana is for node operators. It is a remote control for your lightning node running on a different device. If you don't have a node and don't plan to setup one, this app is not what you are looking for. Please be fair and don't give a bad rating in this case. You wouldn't rate a movie because you don't have a TV...
 
 ## Node compatibility
-At the moment BitBanana is **only compatible with LND.**  
-Support for other lightning implementations is planned for future releases.
+At the moment BitBanana is compatible with 
+- LND
+- Core Lightning
+- LndHub
 
 ## Node setup
 There are lots of different ways how a node can be setup.
-This documentation will only cover the part of connecting BitBanana to your node, once it is already fully setup. 
+This documentation will only cover the part of connecting BitBanana to your node, once it is already running. 
 
 ## General connection process
 After your node is setup you need to provide BitBanana with the necessary information to connect. 
 
-The required information is:
+Depending on the used implementation, the required information is:
 - The host and port
-- A certificate  (for secure communication, not needed when tor is used)
-- A macaroon file  (permission handling for LND node)
+- A host certificate  (for secure communication, not needed when tor is used)
+- A macaroon file  (only LND, permission handling for LND node)
+- A client certificate & key  (only Core Lightning, for tls authentication)
+- Username & Password (only LndHub)
 
-This information must be provided to BitBanana as a lndconnect string.  
-The lndconnect string can be either copy/pasted or scanned if it is provided as QR-Code.  
-How to get access to the lndconnect string depends on the project you used to setup your node.
-As the QR-Code is very dense, sometimes the QR-Code won't scan. Please fall back to copy/paste in these cases.
+This information must be provided to BitBanana either by inputting it manually or by using a connection URI that contains all that information.
+Such a connection URI can be either copy/pasted or scanned if it is provided as QR-Code.  
+How to get access to the connection URI depends on the project you used to setup your node.
+As the QR-Code might be very dense, sometimes the QR-Code won't scan. Please fall back to copy/paste in these cases.
 
 **Attention:**  
-The lndconnect string contains all information needed to access the funds of your LND node.  
+These connection URIs contains all information needed to access the funds of your node / wallet.  
 Keep it confidential and do not save it anywhere.
 
 ## Connection strategies
@@ -45,7 +49,7 @@ Using Tailscale or Zerotier is a very cool alternative. This method is as fast a
 
 
 ## Detailed connection instructions
-Depending on the project you used to setup your LND node, connection steps may vary.  
+Depending on the project you used to setup your node, connection steps may vary.  
 Here are the guides for the most commonly used projects: (alphabetically ordered)
 
 [BTCPay](https://github.com/michaelWuensch/BitBanana/wiki/Connect-BTCPay)  
