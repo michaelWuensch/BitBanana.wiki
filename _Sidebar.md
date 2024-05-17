@@ -1,8 +1,15 @@
 <ul>
-  <li>Top level page
+  <li>Home</li>
+  <li>Setup
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Connect Alby</li>
+      <li>Connect BTCPay</li>
+      <li>Connect LNbits</li>
+      <li>Connect MyNode</li>
+      <li>Connect nodl</li>
+      <li>Connect Raspiblitz</li>
+      <li>Connect Start9</li>
+      <li>Connect Umbrel</li>
     </ul>
-</li>
+  </li>
 </ul>
