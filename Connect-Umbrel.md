@@ -2,14 +2,14 @@
 
 [Umbrel](https://umbrel.com/) is an OS for running a personal server in your home. Self-host open source apps like Nextcloud, Bitcoin node, and more.
 
-### How to connect BitBanana using LND and Tor:
+### Connect BitBanana using LND and Tor:
 
     - Open the "Lightning Node" app on your umbrel
     - Use the three dots in the top right and select "Connect wallet"
     - Choose gRPC(Tor) as mode
     - Scan the QR-Code with BitBanana or copy/paste the lndconnect URL
 
-### How to connect BitBanana using LND and Clearnet + Tailscale:
+### Connect BitBanana using LND and Clearnet + Tailscale:
 
     - Install the tailscale app on your umbrel
     - Install the tailscale app on your android phone
