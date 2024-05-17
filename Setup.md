@@ -21,7 +21,7 @@ Depending on the used implementation, the required information is:
 - A client certificate & key  (only Core Lightning, for tls authentication)
 - Username & Password (only LndHub)
 
-This information must be provided to BitBanana either by inputting it manually or by using a connection URI that contains all that information.
+This information must be provided to BitBanana either by inputting it manually or by using a [connection URI](https://github.com/michaelWuensch/BitBanana/wiki/Connect-URIs) that contains all that information.
 Such a connection URI can be either copy/pasted or scanned if it is provided as QR-Code.  
 How to get access to the connection URI depends on the project you used to setup your node.
 As the QR-Code might be very dense, sometimes the QR-Code won't scan. Please fall back to copy/paste in these cases.
