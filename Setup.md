@@ -7,6 +7,8 @@ At the moment BitBanana is compatible with
 - Core Lightning
 - LndHub
 
+Your experience using BitBanana can change depending on the option you choose. For further insight, please check the [backend differences](https://github.com/michaelWuensch/BitBanana/wiki/Lnd-vs-Core-Lightning).
+
 ## Node setup
 There are lots of different ways how a node can be setup.
 This documentation will only cover the part of connecting BitBanana to your node, once it is already running. 
