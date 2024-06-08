@@ -3,12 +3,12 @@ Currently, LND nodes deliver a superior experience with BitBanana, as Core Light
 
 **Drawbacks when using Core Lightning:**
 - Incoming unconfirmed transactions are not recognized and therefore not reflected in the balance
-- Transaction history does not display on-chain transactions
+- Transaction history does not display on-chain transactions (only for versions prior to 24.05)
 - Transaction history does not display internal transactions (channel events)
 - No keysend message display
 - No closing transaction id for closed channels < 100 confirmations
 - No legacy Segwit addresses (P2PSH)
-- No Taproot addresses (due to a bug in 24.02.2, fallback to bech32 for now)
+- No Taproot addresses (only for versions prior to 24.05)
 - No live updates of views (refresh manually)
 - No absolute on-chain fee calculation 
 
