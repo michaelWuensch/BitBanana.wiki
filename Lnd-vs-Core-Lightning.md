@@ -11,4 +11,8 @@ Currently, LND nodes deliver a superior experience with BitBanana, as Core Light
 - No Taproot addresses (only for versions prior to 24.05)
 - No live updates of views (refresh manually)
 - No absolute on-chain fee calculation 
+- No watchtower management
 
+On the other hand Core Lightning supports the following features that are not supported on LND:
+- Bolt12 sending
+- Bolt12 receiving
